@@ -13,7 +13,7 @@ git init
 git add .
 ````
 
-![Descripción de la imagen](ruta/a/tu/imagen.png)
+![Descripción de la imagen](/assets/images/Captura%20de%20pantalla%202025-12-12%20110328.png)
 
 
 ###  capturar el cambio y crear un comentario sobre el que nos permita saber lo que hicimos
@@ -22,11 +22,14 @@ git add .
 git commit -m "mensaje significativo"
 ````
 
+![commit](/assets/images/Captura%20de%20pantalla%202025-12-12%20110802.png)
+
 ### crear una rama de trabajo  personal para trabajar sobre una parte especifica del proyecto y utilizar automaticamente esta rama
 
 ````sh
 git checkout  -b nombre-nueva-rama
 `````
+![checkout](/assets/images/Captura%20de%20pantalla%202025-12-12%20111023.png)
 
 ### fusionar rama con la main
 
