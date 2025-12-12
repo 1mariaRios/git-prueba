@@ -5,3 +5,15 @@
     margin:0;
     font-family: "Manrope", sans-serif;
 }
+
+.container{
+    margin: 2rem  4rem;
+    display:flex;
+    flex-direction:row;
+    gap: 1.5 rem;
+
+}
+
+.col{
+    flex: 1 1 0;
+}
