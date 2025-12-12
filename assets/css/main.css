@@ -10,6 +10,8 @@
     font-weight: 300;
 }
 
+
+
 .container{
     margin: 2rem  4rem;
     display:flex;
@@ -18,8 +20,25 @@
 
 }
 
+p{
+    text-align:justify-text;
+}
+
+
 .col{
     flex: 1 1 0;
 }
 
-/* crear archivo .md siguiendo el aprendizaje que estamos haciendo siguiendo un panatallazo de lo vamos aplicando en el projecto */
+.title{
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    box-sizing: border-box;
+    font-style: normal;
+    font-weight: 700;
+    text-align:center;
+}
+
+.header{
+    margin: 2rem  0;
+}
+
